@@ -30,6 +30,7 @@ fieldset { border:0; padding:0; margin:0; }
 .choice input:focus-visible+span { outline:3px solid rgba(22,140,137,.25); }
 button { height:58px; margin-top:8px; border:0; border-radius:5px; color:white; background:var(--teal-dark); font-weight:700; letter-spacing:.12em; cursor:pointer; box-shadow:0 7px 16px rgba(13,112,110,.24); }
 button:hover { background:#095e5d; } button span { margin-left:12px; }
+button:disabled { cursor:wait; opacity:.65; }
 .notice { margin:-10px 0 0; color:var(--teal-dark); text-align:center; font-size:14px; }
 .listSection { padding-top:62px; }
 .receptionList { display:grid; gap:12px; }
